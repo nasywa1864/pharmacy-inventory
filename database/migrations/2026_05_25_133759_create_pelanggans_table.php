@@ -14,6 +14,7 @@ return new class extends Migration
         Schema::create('pelanggans', function (Blueprint $table) {
             $table->id();
             $table->string('nama_pelanggan');
+            $table->string('jenis_kelamin');
             $table->string('no_telp');
             $table->string('alamat');
             $table->timestamps();

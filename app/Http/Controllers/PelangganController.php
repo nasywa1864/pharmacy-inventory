@@ -32,6 +32,7 @@ class PelangganController extends Controller
     {
         Pelanggan::create([
             'nama_pelanggan' => $request->nama_pelanggan,
+            'jenis_kelamin' => $request->jenis_kelamin,
             'no_telp' => $request->no_telp,
             'alamat' => $request->alamat,
         ]);
@@ -54,6 +55,7 @@ class PelangganController extends Controller
 
         $pelanggan->update([
             'nama_pelanggan' => $request->nama_pelanggan,
+            'jenis_kelamin' => $request->jenis_kelamin,
             'no_telp' => $request->no_telp,
             'alamat' => $request->alamat,
         ]);

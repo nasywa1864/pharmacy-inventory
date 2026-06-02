@@ -25,6 +25,16 @@
             <input type="text" name="nama_pelanggan" value="{{ $pelanggan->nama_pelanggan }}" required>
         </div>
 
+        {{-- JENIS KELAMIN --}}
+        <div class="form-group">
+            <label>Jenis Kelamin</label>
+            <select name="jenis_kelamin" required>
+                <option value="">Pilih Jenis Kelamin</option>
+                <option value="Laki-laki" {{ $pelanggan->jenis_kelamin == 'Laki-laki' ? 'selected' : '' }}>Laki-laki</option>
+                <option value="Perempuan" {{ $pelanggan->jenis_kelamin == 'Perempuan' ? 'selected' : '' }}>Perempuan</option>
+            </select>
+        </div>
+
         {{-- NO TELP --}}
         <div class="form-group">
             <label>No Telp</label>

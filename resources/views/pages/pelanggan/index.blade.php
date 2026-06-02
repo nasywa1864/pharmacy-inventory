@@ -41,6 +41,7 @@
             <tr>
                 <th>No</th>
                 <th>Nama Pelanggan</th>
+                <th>Jenis Kelamin</th>
                 <th>No Telp</th>
                 <th>Alamat</th>
                 <th>Actions</th>
@@ -53,6 +54,7 @@
             <tr>
                 <td>{{ $loop->iteration }}</td>
                 <td>{{ $pelanggan->nama_pelanggan }}</td>
+                <td>{{ $pelanggan->jenis_kelamin }}</td>
                 <td>{{ $pelanggan->no_telp }}</td>
                 <td>{{ $pelanggan->alamat }}</td>
                 <td class="action-buttons">

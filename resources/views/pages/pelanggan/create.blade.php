@@ -25,6 +25,16 @@
             <input type="text" name="nama_pelanggan" placeholder="Masukkan nama pelanggan" required>
         </div>
 
+        {{-- JENIS KELAMIN --}}
+        <div class="form-group">
+            <label>Jenis Kelamin</label>
+            <select name="jenis_kelamin" required>
+                <option value="">Pilih Jenis Kelamin</option>
+                <option value="Laki-laki">Laki-laki</option>
+                <option value="Perempuan">Perempuan</option>
+            </select>
+        </div>
+
         {{-- NO TELP --}}
         <div class="form-group">
             <label>No Telp</label>

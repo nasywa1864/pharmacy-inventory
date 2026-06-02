@@ -10,6 +10,7 @@ class Pelanggan extends Model
     protected $guarded = ['id'];
     protected $fillable = [
         'nama_pelanggan',
+        'jenis_kelamin',
         'alamat',
         'no_telp',
     ];
